@@ -20,7 +20,7 @@ const socials = [
     href: "https://www.linkedin.com/in/wendyll-jay-tautoan-742083408/",
     icon: FaLinkedin,
   },
-  { label: "Instagram", href: "https://www.instagram.com", icon: FaInstagram },
+  { label: "Instagram", href: "https://www.instagram.com/its.dyllj/", icon: FaInstagram },
   { label: "Facebook", href: "https://www.facebook.com", icon: FaFacebook },
 ];
 
